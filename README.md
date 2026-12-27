@@ -1,6 +1,6 @@
 # aula-api
 
-Multi-tenant REST API for **attendance (QR check-in) and grading** in Mexican K-12 schools.
+Multi-tenant REST API for **attendance (QR check-in) and grading** in Mexican basic-education (K-9) schools.
 It is a clean, standalone re-implementation of the core of [Bitácora Escolar](https://bitacoraescolar.app),
 the school-management SaaS I built and run in production, written to show how I design and test a backend.
 
@@ -65,3 +65,14 @@ app/
   security.py   bcrypt + JWT + role dependencies
 tests/          fixtures build two schools so every test can check isolation
 ```
+
+## Copyright
+
+© 2026 Gabriel Jaciel Cruz Galicia. All rights reserved.
+
+This repository is public **only as a portfolio sample** so reviewers can read the code. No license is granted:
+you may not copy, modify, redistribute or use this code, in whole or in part, without written permission.
+The production code of Bitácora Escolar is not part of this repository.
+
+Contact: gabrieljacielcruz@gmail.com · [gabrieljcg.com](https://gabrieljcg.com)
+
